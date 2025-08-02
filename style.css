@@ -1,0 +1,20 @@
+body{
+    display: flex;
+    justify-content: center;
+}
+
+.gridContainer{
+    display: flex;
+    flex-wrap: wrap;
+    width: 960px;
+    height: 960px;
+    background-color: bisque;
+}
+
+.gridSizeChange{
+    max-width: 90px;
+    max-height: 30px;
+    font-size: 12px;
+    background-color: aqua;
+    font-weight: bold;
+}
